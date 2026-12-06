@@ -28,7 +28,7 @@ Estudantes do Ensino Médio e candidatos ao ENEM e vestibulares.
 | Dom Casmurro | Machado de Assis | 1899 | Explora ciúme, memória e relações humanas. | [PDF](realismo-naturalismo/machado-de-assis_dom-casmurro.pdf) |
 | Memórias Póstumas de Brás Cubas | Machado de Assis | 1881 | Obra marcante do Realismo brasileiro. | [PDF](realismo-naturalismo/machado-de-assis_memorias-postumas-de-bras-cubas.pdf) |
 | O Cortiço | Aluísio Azevedo | 1890 | Retrata desigualdades sociais e o Naturalismo. | [PDF](realismo-naturalismo/aluisio-azevedo_o-cortico.pdf) |
-| Triste Fim de Policarpo Quaresma | Lima Barreto | 1911 | Apresenta críticas à sociedade brasileira. | [PDF](pre-modernismo/lima-barreto_triste-fim-de-policarpo-quaresma.pdf) |
+| Triste Fim de Policarpo Quaresma | Lima Barreto | 1911 (folhetim) / 1915 (livro) | Apresenta críticas à sociedade brasileira. | [PDF](pre-modernismo/lima-barreto_triste-fim-de-policarpo-quaresma.pdf) |
 | Eu | Augusto dos Anjos | 1912 | Reúne poemas com linguagem e temas marcantes. | [PDF](pre-modernismo/augusto-dos-anjos_eu.pdf) |
 
 ## Fontes de pesquisa
